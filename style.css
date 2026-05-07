@@ -1,0 +1,95 @@
+:root {
+    --primary-blue: #00d2ff;
+    --primary-green: #3aed8d;
+    --dark-blue: #3a7bd5;
+    --glass-white: rgba(255, 255, 255, 0.9);
+}
+
+body {
+    background: linear-gradient(135deg, var(--dark-blue), var(--primary-green));
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+/* Fon effektlari */
+.background-circles .circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(50px);
+    z-index: -1;
+}
+.c1 { width: 300px; height: 300px; background: #00d2ff; top: -50px; left: -50px; }
+.c2 { width: 250px; height: 250px; background: #3aed8d; bottom: -50px; right: -50px; }
+
+/* Asosiy karta */
+.game-card {
+    background: var(--glass-white);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+    width: 380px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.main-title { color: #2c3e50; font-size: 32px; margin: 0; }
+.subtitle { color: #7f8c8d; margin-bottom: 30px; }
+
+input {
+    width: 100px;
+    padding: 15px;
+    font-size: 22px;
+    border-radius: 15px;
+    border: 2px solid #e0e0e0;
+    text-align: center;
+    outline: none;
+    transition: 0.3s;
+}
+input:focus { border-color: var(--primary-blue); }
+
+.start-btn {
+    margin-top: 20px;
+    padding: 15px 40px;
+    font-size: 20px;
+    background: linear-gradient(to right, var(--primary-blue), var(--dark-blue));
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(58,123,213,0.3);
+    transition: 0.3s;
+}
+.start-btn:hover { transform: translateY(-3px); box-shadow: 0 15px 25px rgba(58,123,213,0.4); }
+
+/* O'yin elementlari */
+.game-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+.icon-btn { background: #f0f2f5; border: none; padding: 10px; border-radius: 12px; cursor: pointer; font-size: 20px; }
+.info-badge, .score-badge { background: #e3f2fd; padding: 8px 15px; border-radius: 50px; font-weight: bold; color: #1976d2; }
+
+.question-text { font-size: 48px; font-weight: 800; margin: 20px 0; color: #2c3e50; }
+
+.options-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+.option-btn {
+    padding: 20px;
+    font-size: 24px;
+    background: white;
+    border: 2px solid #f0f0f0;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+    color: #34495e;
+}
+.option-btn:hover { background: var(--primary-green); color: white; border-color: var(--primary-green); transform: scale(1.05); }
+
+.feedback-text { height: 30px; font-size: 20px; font-weight: bold; margin-top: 20px; }
